@@ -1,0 +1,32 @@
+# Build output
+Output/
+Listings/
+Objects/
+Debug/
+Release/
+build/
+
+# Keil / ARM compiler generated files
+*.o
+*.d
+*.crf
+*.dep
+*.lnp
+*.map
+*.lst
+*.htm
+*.html
+*.axf
+*.elf
+*.hex
+*.bin
+*.sct.Bak
+
+# User/editor local state
+*.uvguix.*
+*.uvoptx.bak
+.vscode/
+
+# OS files
+Thumbs.db
+Desktop.ini
